@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <div className="prose-wrap">
+    <section className="site-wrap page-intro">
       <h1>not found</h1>
 
       <p className="mt-3">
@@ -10,11 +10,9 @@ export default function NotFound() {
         have existed.
       </p>
 
-      <ul className="mt-5 flex flex-wrap gap-x-4 text-sm">
-          <li >
-            <Link href="/">go home</Link>
-          </li>
-      </ul>
-    </div>
+      <p className="mt-5">
+        <Link href="/">go home</Link>
+      </p>
+    </section>
   );
 }

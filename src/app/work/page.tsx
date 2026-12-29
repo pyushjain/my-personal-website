@@ -18,7 +18,7 @@ export default function WorkPage() {
           i enjoy solving problems through software.
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-muted">
-          full-stack products, ai systems and tools i've taken from a rough idea
+          full-stack products, ai systems and tools i&apos;ve taken from a rough idea
           to working software.
         </p>
       </header>
@@ -31,7 +31,7 @@ export default function WorkPage() {
         <p>
           wanna build together?{" "}
           <Link href="/contact">
-            let's talk <span aria-hidden="true">→</span>
+            let&apos;s talk <span aria-hidden="true">→</span>
           </Link>
         </p>
       </aside>

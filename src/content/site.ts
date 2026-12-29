@@ -12,7 +12,7 @@ export const site = {
 
 export const socials = {
   linkedin: "https://www.linkedin.com/in/piyush-jain-2005-/",
-  github: "https://github.com/whyismeleige",
+  github: "https://github.com/pyushjain",
   substack: "https://substack.com/@pyushjain",
   email: `mailto:${site.email}`,
 } as const;

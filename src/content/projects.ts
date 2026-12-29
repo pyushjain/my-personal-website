@@ -20,10 +20,6 @@ export const projects: Project[] = [
     tags: ["voice ai", "fastapi", "android", "google cloud"],
     links: [
       {
-        label: "website",
-        href: "https://ridesaathi.piyushbuilds.me",
-      },
-      {
         label: "repo",
         href: `${socials.github}/ride-saathi`,
       },
@@ -37,9 +33,8 @@ export const projects: Project[] = [
       "an auditing system for measuring how brands appear across ai answer engines, capable of running thousands of prompts with background jobs and structured analysis.",
     tags: ["fastapi", "postgresql", "redis", "celery", "llms"],
     links: [
-      { label: "website", href: "https://marrai.tech" },
-      { label: "frontend repo", href: `${socials.github}/marrai-web` },
-      { label: "backend repo", href: `${socials.github}/marrai-backend` },
+      { label: "website", href: "https://marrai.pyushjain.dev" },
+      { label: "repo", href: `${socials.github}/marrai` },
     ],
   },
   {
