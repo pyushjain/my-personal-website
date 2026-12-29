@@ -15,22 +15,22 @@ export default function AboutPage() {
           i like building stuff.
         </h1>
         <div className="mt-9 space-y-5 text-lg leading-relaxed">
-          <p>i'm piyush, a software developer from hyderabad, india.</p>
+          <p>i&apos;m piyush, a software developer from hyderabad, india.</p>
           <p>
             i like building things, that can genuinely solve problems for
             others.
           </p>
           <p>
             most of my work sits somewhere between full-stack development, ai
-            and automation. i've built web applications, ai automations, ai
+            and automation. i&apos;ve built web applications, ai automations, ai
             agents, etc.
           </p>
           <p>
-            i've also won multiple hackathons and have actively participated in
+            i&apos;ve also won multiple hackathons and have actively participated in
             various club activities in my college.
           </p>
           <p>
-            outside software, i'm interested in mountaineering, filmmaking,
+            outside software, i&apos;m interested in mountaineering, filmmaking,
             anime and manga.
             <br /> i also dump my thoughts on{" "}
             <a

@@ -12,10 +12,10 @@ export default function ContactPage() {
       <article className="page-intro max-w-[45rem]">
         <p className="eyebrow">contact</p>
         <h1 className="mt-4 text-balance text-4xl sm:text-6xl">
-          let's build together.
+          let&apos;s build together.
         </h1>
         <p className="mt-7 text-lg leading-relaxed">
-          let's talk. if our vibes match, let's build together.
+          let&apos;s talk. if our vibes match, let&apos;s build together.
         </p>
         <p className="mt-4 text-lg leading-relaxed text-muted">hit me up.</p>
         <div className="mt-10 border-t border-rule">

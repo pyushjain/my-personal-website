@@ -10,6 +10,7 @@ const isDev = process.env.NODE_ENV === "development";
 const scriptSrc = `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""}`;
 
 const nextConfig: NextConfig = {
+  devIndicators: false,
   // Use the compiler API directly. It avoids an extra CLI process during
   // builds and keeps type checking deterministic in restricted CI runners.
   experimental: { useTypeScriptCli: false },
