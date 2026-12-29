@@ -14,24 +14,24 @@ export default function WorkPage() {
     <div className="site-wrap">
       <header className="page-intro">
         <p className="eyebrow">work</p>
-        <h1 className="mt-4 max-w-2xl text-balance text-3xl sm:text-5xl">
+        <h1 className="display">
           i enjoy solving problems through software.
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-muted">
-          full-stack products, ai systems and tools i've taken from a rough idea
+          Full-stack products, AI systems and tools I’ve taken from a rough idea
           to working software.
         </p>
       </header>
       <div>
         {projects.map((project, index) => (
-          <ProjectPreview key={project.slug} project={project} index={index} />
+          <ProjectPreview key={project.slug} project={project} index={index} headingLevel={2} />
         ))}
       </div>
       <aside className="mt-16 border-t border-rule pt-7">
         <p>
-          wanna build together?{" "}
+          Wanna build together?{" "}
           <Link href="/contact">
-            let's talk <span aria-hidden="true">→</span>
+            Let’s talk <span aria-hidden="true">→</span>
           </Link>
         </p>
       </aside>

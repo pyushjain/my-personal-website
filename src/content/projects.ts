@@ -16,8 +16,8 @@ export const projects: Project[] = [
     title: "ride saathi",
     subtitle: "voice-first ride booking for older adults.",
     description:
-      "a multilingual voice interface that helps older adults choose a destination conversationally, confirm the details and hand the ride off to uber.",
-    tags: ["voice ai", "fastapi", "android", "google cloud"],
+      "a multilingual voice interface that helps older adults choose a destination conversationally, confirm the details and hand the ride off to Uber.",
+    tags: ["Voice AI", "FastAPI", "Android", "Google Cloud"],
     links: [
       {
         label: "website",
@@ -32,10 +32,10 @@ export const projects: Project[] = [
   {
     slug: "marrai",
     title: "marrai",
-    subtitle: "ai visibility auditing at scale.",
+    subtitle: "AI visibility auditing at scale.",
     description:
-      "an auditing system for measuring how brands appear across ai answer engines, capable of running thousands of prompts with background jobs and structured analysis.",
-    tags: ["fastapi", "postgresql", "redis", "celery", "llms"],
+      "an auditing system for measuring how brands appear across AI answer engines, capable of running thousands of prompts with background jobs and structured analysis.",
+    tags: ["FastAPI", "PostgreSQL", "Redis", "Celery", "LLMs"],
     links: [
       { label: "website", href: "https://marrai.tech" },
       { label: "frontend repo", href: `${socials.github}/marrai-web` },
@@ -44,11 +44,11 @@ export const projects: Project[] = [
   },
   {
     slug: "sjc-result-hub",
-    title: "sjc result hub",
+    title: "SJC result hub",
     subtitle: "a faster way to explore academic results and leaderboards.",
     description:
       "a full-stack result exploration platform that turns structured academic data into searchable views, filters and leaderboards.",
-    tags: ["next.js", "postgresql", "prisma", "supabase", "vercel"],
+    tags: ["Next.js", "PostgreSQL", "Prisma", "Supabase", "Vercel"],
   },
 ];
 

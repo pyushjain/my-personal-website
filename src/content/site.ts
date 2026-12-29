@@ -12,7 +12,7 @@ export const site = {
 
 export const socials = {
   linkedin: "https://www.linkedin.com/in/piyush-jain-2005-/",
-  github: "https://github.com/whyismeleige",
+  github: "https://github.com/pyushjain",
   substack: "https://substack.com/@pyushjain",
   email: `mailto:${site.email}`,
 } as const;
@@ -48,9 +48,9 @@ export const capabilities = [
 ] as const;
 
 export const tools = [
-  { group: "web", items: "next.js, react, typescript, tailwind css" },
-  { group: "backend", items: "python, fastapi, node.js, postgresql, redis" },
-  { group: "ai", items: "llm apis, ai agents, vector databases" },
-  { group: "infrastructure", items: "linux, docker, supabase, vercel, cloud" },
-  { group: "automation", items: "n8n, puppeteer, scripts and apis" },
+  { group: "Web", items: "Next.js, React, TypeScript, Tailwind CSS" },
+  { group: "Backend", items: "Python, FastAPI, Node.js, PostgreSQL, Redis" },
+  { group: "AI", items: "LLM APIs, AI agents, vector databases" },
+  { group: "Infrastructure", items: "Linux, Docker, Supabase, Vercel, cloud" },
+  { group: "Automation", items: "n8n, Puppeteer, scripts and APIs" },
 ] as const;
