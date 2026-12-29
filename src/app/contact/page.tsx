@@ -9,16 +9,16 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="site-wrap">
-      <article className="page-intro max-w-[45rem]">
+      <article className="page-intro">
         <p className="eyebrow">contact</p>
-        <h1 className="mt-4 text-balance text-4xl sm:text-6xl">
-          let's build together.
+        <h1 className="display">
+          let’s build together.
         </h1>
         <p className="mt-7 text-lg leading-relaxed">
-          let's talk. if our vibes match, let's build together.
+          let’s talk. If our vibes match, let’s build together.
         </p>
         <p className="mt-4 text-lg leading-relaxed text-muted">hit me up.</p>
-        <div className="mt-10 border-t border-rule">
+        <div className="mt-10 max-w-3xl border-t border-rule">
           <a className="contact-row quiet-link" href={socials.email}>
             <span>
               <span className="block text-sm text-muted">email</span>
@@ -33,7 +33,7 @@ export default function ContactPage() {
             rel="noreferrer noopener"
           >
             <span>
-              <span className="block text-sm text-muted">elsewhere</span>github
+              <span className="block text-sm text-muted">elsewhere</span>GitHub
             </span>
             <span aria-hidden="true">↗</span>
           </a>
@@ -45,7 +45,7 @@ export default function ContactPage() {
           >
             <span>
               <span className="block text-sm text-muted">elsewhere</span>
-              linkedin
+              LinkedIn
             </span>
             <span aria-hidden="true">↗</span>
           </a>

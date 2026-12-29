@@ -11,34 +11,34 @@ export default function AboutPage() {
     <div className="site-wrap">
       <article className="editorial-page">
         <p className="eyebrow">about</p>
-        <h1 className="mt-4 text-balance text-3xl sm:text-5xl">
+        <h1 className="display">
           i like building stuff.
         </h1>
-        <div className="mt-9 space-y-5 text-lg leading-relaxed">
-          <p>i'm piyush, a software developer from hyderabad, india.</p>
+        <div className="mt-9 max-w-[38rem] space-y-5 text-lg leading-relaxed">
+          <p>I’m Piyush, a software developer from Hyderabad, India.</p>
           <p>
             i like building things, that can genuinely solve problems for
             others.
           </p>
           <p>
-            most of my work sits somewhere between full-stack development, ai
-            and automation. i've built web applications, ai automations, ai
+            most of my work sits somewhere between full-stack development, AI
+            and automation. I’ve built web applications, AI automations, AI
             agents, etc.
           </p>
           <p>
-            i've also won multiple hackathons and have actively participated in
+            I’ve also won multiple hackathons and have actively participated in
             various club activities in my college.
           </p>
           <p>
-            outside software, i'm interested in mountaineering, filmmaking,
+            outside software, I’m interested in mountaineering, filmmaking,
             anime and manga.
-            <br /> i also dump my thoughts on{" "}
+            <br /> I also dump my thoughts on{" "}
             <a
               href="https://substack.com/@pyushjain"
               target="_blank"
               rel="noreferrer noopener"
             >
-              substack
+              Substack
             </a>
             .
           </p>

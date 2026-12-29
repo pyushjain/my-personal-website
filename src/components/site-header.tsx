@@ -3,37 +3,38 @@ import { nav, site } from "@/content/site";
 
 export function SiteHeader() {
   return (
-    <header className="site-wrap pt-7 pb-8 sm:pt-10 sm:pb-12">
-      <div className="flex flex-wrap items-baseline justify-between gap-x-8 gap-y-3 border-b border-rule pb-5">
-        <Link href="/" className="quiet-link font-semibold tracking-[-0.012em]">
-          {site.name} <span className="font-normal text-muted">/ {site.handle}</span>
-        </Link>
-        <nav aria-label="Primary">
-          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm sm:gap-x-5">
-            {nav.map((item) => {
-              const external = item.href.startsWith("http");
-              return (
-                <li key={item.href}>
-                  {external ? (
-                    <a
-                      href={item.href}
-                      target="_blank"
-                      rel="noreferrer noopener"
-                      className="quiet-link text-muted"
-                    >
-                      {item.label}
-                    </a>
-                  ) : (
-                    <Link href={item.href} className="quiet-link text-muted">
-                      {item.label}
-                    </Link>
-                  )}
-                </li>
-              );
-            })}
-          </ul>
-        </nav>
+    <header className="site-wrap masthead">
+      <Link href="/" className="brand">
+        <svg viewBox="0 0 32 32" width="32" aria-hidden="true">
+          {[0, 45, 90, 135].map(angle => (
+            <path key={angle} transform={`rotate(${angle} 16 16)`} d="M16 0v32" stroke="var(--accent)" strokeWidth="5.5" />
+          ))}
+        </svg>
+        {site.name}
+      </Link>
+      <div className="location">
+        <svg viewBox="0 0 20 20" width="17" fill="none" stroke="currentColor" strokeWidth="1.4" aria-hidden="true">
+          <circle cx="10" cy="10" r="9" />
+          <ellipse cx="10" cy="10" rx="4" ry="9" />
+          <path d="M1 10h18" />
+        </svg>
+        {site.location}
       </div>
+      <nav aria-label="Primary">
+        <ul className="flex items-center justify-between gap-[3vw]">
+          {nav.map(item => (
+            <li key={item.href}>
+              {item.href.startsWith("http") ? (
+                <a href={item.href} target="_blank" rel="noreferrer noopener">
+                  {item.label}<span aria-hidden="true"> ↗</span>
+                </a>
+              ) : (
+                <Link href={item.href}>{item.label}</Link>
+              )}
+            </li>
+          ))}
+        </ul>
+      </nav>
     </header>
   );
 }
